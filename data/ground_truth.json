@@ -1,0 +1,3256 @@
+{
+  "spec_version": "1.0",
+  "period_convention": "FY{YYYY} where YYYY = calendar year of fiscal period-end date (Jan 1-7 rolled back 1 year)",
+  "reconciliation_rule": "Latest SEC filing_date wins (as-restated / continuing operations)",
+  "num_filings": 12,
+  "num_companies": 10,
+  "total_per_filing_records": 108,
+  "total_consolidated_records": 96,
+  "per_filing_records": [
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 138573.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (72,559) + Other countries (172,153)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 244712.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (72,559) + Other countries (172,153)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 63.85,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (72,559) + Other countries (172,153)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 147859.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (74,200) + Other countries (172,269)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 246469.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (74,200) + Other countries (172,269)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 62.5,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (74,200) + Other countries (172,269)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "us_revenue",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 133803.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (68,366) + Other countries (163,648)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 232014.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (68,366) + Other countries (163,648)"
+    },
+    {
+      "filing_id": "AAPL_FY2023_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2023-11-03",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 63.42,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 64,
+      "valid_pages": [
+        64
+      ],
+      "note": "China (68,366) + Other countries (163,648)"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 142196.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "China (66,952) + Other countries (181,887)"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 248839.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "China (66,952) + Other countries (181,887)"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 63.64,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "China (66,952) + Other countries (181,887)"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 138573.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 244712.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 63.85,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 147859.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 246469.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "AAPL_FY2024_10K",
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "filing_date": "2024-11-01",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 62.5,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 68,
+      "valid_pages": [
+        68
+      ],
+      "note": "Agrees with FY2023 10-K"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 124704.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries (FYE Jun 30)"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 120418.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries (FYE Jun 30)"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 49.13,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries (FYE Jun 30)"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 106744.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 105171.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 49.63,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 100218.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 98052.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "MSFT_FY2024_10K",
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "filing_date": "2024-07-30",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 49.45,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 141,
+      "valid_pages": [
+        141
+      ],
+      "note": "United States vs Other countries"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "Jan 26, 2025",
+      "value": 61257.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "Jan 26, 2025",
+      "value": 69240.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "Jan 26, 2025",
+      "value": 53.06,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "Jan 28, 2024",
+      "value": 26966.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "Jan 28, 2024",
+      "value": 33956.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "Jan 28, 2024",
+      "value": 55.74,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "Jan 29, 2023",
+      "value": 8292.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "Jan 29, 2023",
+      "value": 18682.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "NVDA_FY2025_10K",
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "filing_date": "2025-02-26",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "Jan 29, 2023",
+      "value": 69.26,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Sum of Singapore, Taiwan, China, Other"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2025",
+      "value": 557622.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations (FYE Jan 31)"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2025",
+      "value": 123363.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations (FYE Jan 31)"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2025",
+      "value": 18.12,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations (FYE Jan 31)"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 532076.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 116049.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 17.91,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 508685.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 102604.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "WMT_FY2025_10K",
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "filing_date": "2025-03-14",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 16.78,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 123,
+      "valid_pages": [
+        123
+      ],
+      "note": "U.S. operations vs Non-U.S. operations"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 15100.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $32,681M minus US $15.1B ($15,100M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 17581.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $32,681M minus US $15.1B ($15,100M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 53.8,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $32,681M minus US $15.1B ($15,100M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 15000.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $34,229M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 19229.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $34,229M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 56.18,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $34,229M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "us_revenue",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 15000.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $35,355M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 20355.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $35,355M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2023_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2024-02-07",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2021",
+      "raw_column_label": "2021",
+      "value": 57.57,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 87,
+      "valid_pages": [
+        87
+      ],
+      "note": "Pre-Solventum spin-off: Worldwide $35,355M minus US $15.0B ($15,000M)"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 10800.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "Continuing ops: Worldwide $24,575M minus US $10.8B ($10,800M)"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 13775.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "Continuing ops: Worldwide $24,575M minus US $10.8B ($10,800M)"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 56.05,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "Continuing ops: Worldwide $24,575M minus US $10.8B ($10,800M)"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 10600.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $24,610M minus US $10.6B"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 14010.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $24,610M minus US $10.6B"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 56.93,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $24,610M minus US $10.6B"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 10700.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $26,161M minus US $10.7B"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 15461.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $26,161M minus US $10.7B"
+    },
+    {
+      "filing_id": "MMM_FY2024_10K",
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "filing_date": "2025-02-05",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 59.1,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 91,
+      "valid_pages": [
+        91
+      ],
+      "note": "RESTATED post-Solventum spin-off: Worldwide $26,161M minus US $10.7B"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 50302.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97) / sum of regions (p.98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 38519.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97) / sum of regions (p.98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 43.37,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97) / sum of regions (p.98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 46444.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97/98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 38715.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97/98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 45.46,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "Worldwide U.S. vs International (p.97/98)"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 41981.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "52-wk FY2022 ended Jan 1, 2023 -> FY2022 per Jan 1-7 rollback"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 38009.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "52-wk FY2022 ended Jan 1, 2023 -> FY2022 per Jan 1-7 rollback"
+    },
+    {
+      "filing_id": "JNJ_FY2024_10K",
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "filing_date": "2025-02-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 47.52,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 97,
+      "valid_pages": [
+        97,
+        98
+      ],
+      "note": "52-wk FY2022 ended Jan 1, 2023 -> FY2022 per Jan 1-7 rollback"
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 138657.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 200590.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 59.13,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 127374.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 207323.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 61.94,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 149225.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 249450.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "XOM_FY2024_10K",
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "filing_date": "2025-02-19",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 62.57,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 187,
+      "valid_pages": [
+        187
+      ],
+      "note": "Sales and other operating revenue: United States vs Non-U.S."
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 21551.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,362M (IS p.81) minus US $21,551M (Note 17 p.122)"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 29811.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,362M (IS p.81) minus US $21,551M (Note 17 p.122)"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 58.04,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,362M (IS p.81) minus US $21,551M (Note 17 p.122)"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 22007.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,217M minus US $22,007M"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 29210.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,217M minus US $22,007M"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 57.03,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $51,217M minus US $22,007M"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 18749.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $46,710M minus US $18,749M"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 27961.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $46,710M minus US $18,749M"
+    },
+    {
+      "filing_id": "NKE_FY2024_10K",
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "filing_date": "2024-07-25",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 59.86,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 122,
+      "valid_pages": [
+        122
+      ],
+      "note": "Total revenues $46,710M minus US $18,749M"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 14780.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue (NOT Note 14 p.139 assets)"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 21146.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue (NOT Note 14 p.139 assets)"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2024",
+      "value": 58.86,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue (NOT Note 14 p.139 assets)"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 14138.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 18515.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2023",
+      "value": 56.7,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 12851.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 16459.0,
+      "unit": "USD_M",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "V_FY2024_10K",
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "filing_date": "2024-11-13",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "raw_column_label": "2022",
+      "value": 56.15,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "source_page": 116,
+      "valid_pages": [
+        116
+      ],
+      "note": "Note 3 (p.116): U.S. vs International Net revenue"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2024",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported: single domestic segment (FY ended Feb 1, 2025 -> FY2025)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2024",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported: single domestic segment (FY ended Feb 1, 2025 -> FY2025)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "raw_column_label": "2024",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported: single domestic segment (FY ended Feb 1, 2025 -> FY2025)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2023",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Feb 3, 2024 -> FY2024)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2023",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Feb 3, 2024 -> FY2024)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "raw_column_label": "2023",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Feb 3, 2024 -> FY2024)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2022",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Jan 28, 2023 -> FY2023)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2022",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Jan 28, 2023 -> FY2023)"
+    },
+    {
+      "filing_id": "TGT_FY2024_10K",
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "filing_date": "2025-03-12",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "raw_column_label": "2022",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "source_page": null,
+      "valid_pages": [],
+      "note": "Legitimately not reported (FY ended Jan 28, 2023 -> FY2023)"
+    }
+  ],
+  "consolidated_records": [
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2021",
+      "value": 20355.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2023_10K",
+      "canonical_filing_date": "2024-02-07",
+      "source_page": 87,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 15461.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 19229.0
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 14010.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 17581.0
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 13775.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2021",
+      "value": 57.57,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2023_10K",
+      "canonical_filing_date": "2024-02-07",
+      "source_page": 87,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 59.1,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 56.18
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 56.93,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 53.8
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 56.05,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "us_revenue",
+      "fiscal_period": "FY2021",
+      "value": 15000.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2023_10K",
+      "canonical_filing_date": "2024-02-07",
+      "source_page": 87,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 10700.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 15000.0
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 10600.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": true,
+      "prior_filing_values": [
+        {
+          "filing_id": "MMM_FY2023_10K",
+          "filing_date": "2024-02-07",
+          "value": 15100.0
+        }
+      ]
+    },
+    {
+      "company": "3M Company",
+      "company_match_key": "3m",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 10800.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MMM_FY2024_10K",
+      "canonical_filing_date": "2025-02-05",
+      "source_page": 91,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2021",
+      "value": 232014.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2023_10K",
+      "canonical_filing_date": "2023-11-03",
+      "source_page": 64,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 246469.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 246469.0
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 244712.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 244712.0
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 248839.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2021",
+      "value": 63.42,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2023_10K",
+      "canonical_filing_date": "2023-11-03",
+      "source_page": 64,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 62.5,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 62.5
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 63.85,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 63.85
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 63.64,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "us_revenue",
+      "fiscal_period": "FY2021",
+      "value": 133803.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2023_10K",
+      "canonical_filing_date": "2023-11-03",
+      "source_page": 64,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 147859.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 147859.0
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 138573.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": [
+        {
+          "filing_id": "AAPL_FY2023_10K",
+          "filing_date": "2023-11-03",
+          "value": 138573.0
+        }
+      ]
+    },
+    {
+      "company": "Apple Inc.",
+      "company_match_key": "apple",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 142196.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "AAPL_FY2024_10K",
+      "canonical_filing_date": "2024-11-01",
+      "source_page": 68,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 249450.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 207323.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 200590.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 62.57,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 61.94,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 59.13,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 149225.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 127374.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Exxon Mobil Corporation",
+      "company_match_key": "exxon",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 138657.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "XOM_FY2024_10K",
+      "canonical_filing_date": "2025-02-19",
+      "source_page": 187,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 38009.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 38715.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 38519.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 47.52,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 45.46,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 43.37,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 41981.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 46444.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Johnson & Johnson",
+      "company_match_key": "johnson",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 50302.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "JNJ_FY2024_10K",
+      "canonical_filing_date": "2025-02-13",
+      "source_page": 97,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 98052.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 105171.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 120418.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 49.45,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 49.63,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 49.13,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 100218.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 106744.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Microsoft Corporation",
+      "company_match_key": "microsoft",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 124704.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "MSFT_FY2024_10K",
+      "canonical_filing_date": "2024-07-30",
+      "source_page": 141,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 27961.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 29210.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 29811.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 59.86,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 57.03,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 58.04,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 18749.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 22007.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NIKE, Inc.",
+      "company_match_key": "nike",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 21551.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NKE_FY2024_10K",
+      "canonical_filing_date": "2024-07-25",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 18682.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 33956.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "value": 69240.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 69.26,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 55.74,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "value": 53.06,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 8292.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 26966.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "NVIDIA Corporation",
+      "company_match_key": "nvidia",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "value": 61257.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "NVDA_FY2025_10K",
+      "canonical_filing_date": "2025-02-26",
+      "source_page": 122,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "value": null,
+      "unit": "PCT_0_100",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Target Corporation",
+      "company_match_key": "target",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "value": null,
+      "unit": "USD_M",
+      "status": "not_found",
+      "canonical_filing_id": "TGT_FY2024_10K",
+      "canonical_filing_date": "2025-03-12",
+      "source_page": null,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 16459.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 18515.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 21146.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2022",
+      "value": 56.15,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 56.7,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 58.86,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "us_revenue",
+      "fiscal_period": "FY2022",
+      "value": 12851.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 14138.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Visa Inc.",
+      "company_match_key": "visa",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 14780.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "V_FY2024_10K",
+      "canonical_filing_date": "2024-11-13",
+      "source_page": 116,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 102604.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 116049.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue",
+      "fiscal_period": "FY2025",
+      "value": 123363.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2023",
+      "value": 16.78,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2024",
+      "value": 17.91,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "non_us_revenue_share_pct",
+      "fiscal_period": "FY2025",
+      "value": 18.12,
+      "unit": "PCT_0_100",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "us_revenue",
+      "fiscal_period": "FY2023",
+      "value": 508685.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "us_revenue",
+      "fiscal_period": "FY2024",
+      "value": 532076.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    },
+    {
+      "company": "Walmart Inc.",
+      "company_match_key": "walmart",
+      "field": "us_revenue",
+      "fiscal_period": "FY2025",
+      "value": 557622.0,
+      "unit": "USD_M",
+      "status": "found",
+      "canonical_filing_id": "WMT_FY2025_10K",
+      "canonical_filing_date": "2025-03-14",
+      "source_page": 123,
+      "has_cross_filing_disagreement": false,
+      "prior_filing_values": []
+    }
+  ]
+}

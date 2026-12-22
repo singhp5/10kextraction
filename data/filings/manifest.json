@@ -1,0 +1,134 @@
+[
+  {
+    "label": "AAPL_FY2024_10K",
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "cik": "0000320193",
+    "pdf": "AAPL_FY2024_10K.pdf",
+    "report_date": "2024-09-28",
+    "filing_date": "2024-11-01",
+    "accession_number": "0000320193-24-000123",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+  },
+  {
+    "label": "AAPL_FY2023_10K",
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "cik": "0000320193",
+    "pdf": "AAPL_FY2023_10K.pdf",
+    "report_date": "2023-09-30",
+    "filing_date": "2023-11-03",
+    "accession_number": "0000320193-23-000106",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+  },
+  {
+    "label": "MSFT_FY2024_10K",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "cik": "0000789019",
+    "pdf": "MSFT_FY2024_10K.pdf",
+    "report_date": "2024-06-30",
+    "filing_date": "2024-07-30",
+    "accession_number": "0000950170-24-087843",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+  },
+  {
+    "label": "NVDA_FY2025_10K",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "cik": "0001045810",
+    "pdf": "NVDA_FY2025_10K.pdf",
+    "report_date": "2025-01-26",
+    "filing_date": "2025-02-26",
+    "accession_number": "0001045810-25-000023",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+  },
+  {
+    "label": "WMT_FY2025_10K",
+    "ticker": "WMT",
+    "company_name": "Walmart Inc.",
+    "cik": "0000104169",
+    "pdf": "WMT_FY2025_10K.pdf",
+    "report_date": "2025-01-31",
+    "filing_date": "2025-03-14",
+    "accession_number": "0000104169-25-000021",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+  },
+  {
+    "label": "MMM_FY2024_10K",
+    "ticker": "MMM",
+    "company_name": "3M Company",
+    "cik": "0000066740",
+    "pdf": "MMM_FY2024_10K.pdf",
+    "report_date": "2024-12-31",
+    "filing_date": "2025-02-05",
+    "accession_number": "0000066740-25-000006",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000006/mmm-20241231.htm"
+  },
+  {
+    "label": "MMM_FY2023_10K",
+    "ticker": "MMM",
+    "company_name": "3M Company",
+    "cik": "0000066740",
+    "pdf": "MMM_FY2023_10K.pdf",
+    "report_date": "2023-12-31",
+    "filing_date": "2024-02-07",
+    "accession_number": "0000066740-24-000016",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/66740/000006674024000016/mmm-20231231.htm"
+  },
+  {
+    "label": "JNJ_FY2024_10K",
+    "ticker": "JNJ",
+    "company_name": "Johnson & Johnson",
+    "cik": "0000200406",
+    "pdf": "JNJ_FY2024_10K.pdf",
+    "report_date": "2024-12-29",
+    "filing_date": "2025-02-13",
+    "accession_number": "0000200406-25-000038",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm"
+  },
+  {
+    "label": "XOM_FY2024_10K",
+    "ticker": "XOM",
+    "company_name": "Exxon Mobil Corporation",
+    "cik": "0000034088",
+    "pdf": "XOM_FY2024_10K.pdf",
+    "report_date": "2024-12-31",
+    "filing_date": "2025-02-19",
+    "accession_number": "0000034088-25-000010",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/xom-20241231.htm"
+  },
+  {
+    "label": "NKE_FY2024_10K",
+    "ticker": "NKE",
+    "company_name": "NIKE, Inc.",
+    "cik": "0000320187",
+    "pdf": "NKE_FY2024_10K.pdf",
+    "report_date": "2024-05-31",
+    "filing_date": "2024-07-25",
+    "accession_number": "0000320187-24-000044",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm"
+  },
+  {
+    "label": "V_FY2024_10K",
+    "ticker": "V",
+    "company_name": "Visa Inc.",
+    "cik": "0001403161",
+    "pdf": "V_FY2024_10K.pdf",
+    "report_date": "2024-09-30",
+    "filing_date": "2024-11-13",
+    "accession_number": "0001403161-24-000058",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316124000058/v-20240930.htm"
+  },
+  {
+    "label": "TGT_FY2024_10K",
+    "ticker": "TGT",
+    "company_name": "Target Corporation",
+    "cik": "0000027419",
+    "pdf": "TGT_FY2024_10K.pdf",
+    "report_date": "2025-02-01",
+    "filing_date": "2025-03-12",
+    "accession_number": "0000027419-25-000018",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741925000018/tgt-20250201.htm"
+  }
+]
